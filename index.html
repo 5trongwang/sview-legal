@@ -11,7 +11,7 @@
   <link rel="canonical" href="https://sviewapp.com/">
   <meta property="og:title" content="SView — Swipe Carousel Maker">
   <meta property="og:description" content="A canvas for photos, videos and animated images. Create seamless carousels and collages, then share your work.">
-  <meta property="og:image" content="https://sviewapp.com/assets/iphone/1.png">
+  <meta property="og:image" content="https://sviewapp.com/assets/iphone/r136/en-US/1.jpg">
   <meta property="og:url" content="https://sviewapp.com">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -135,22 +135,6 @@
       display: block;
     }
 
-    /* Text overlay on top of each preview card */
-    .gallery-overlay {
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      padding: 16px 14px 18px;
-      pointer-events: none;
-    }
-    .gallery-overlay p {
-      font-size: 13px;
-      font-weight: 600;
-      color: #fff;
-      line-height: 1.4;
-      letter-spacing: -0.01em;
-      text-align: left;
-    }
-
     /* ===== FEATURES ===== */
     html:not(:lang(en)) .feature-guide { display: none; }
     .feature-guide { display: inline-block; margin-top: 12px; color: var(--color-text); text-underline-offset: 4px; }
@@ -207,7 +191,6 @@
     .badge-tag.accent {
       background: var(--color-text); color: var(--color-bg); border-color: var(--color-text);
     }
-    .gallery-note { color: var(--color-note); font-size: 13px; margin: 10px 24px 18px; }
     .specs { max-width: 760px; margin: 0 auto; padding: 0 24px 64px; }
     .specs h2 { scroll-margin-top: 80px; font-family: var(--font-serif); font-size: 32px; font-weight: 500; margin-bottom: 24px; }
     .specs h3 { font-size: 16px; margin: 24px 0 8px; }
@@ -300,8 +283,6 @@
       .gallery-track { gap: 12px; padding: 0 20px; }
       .gallery-item img { height: 300px; }
       .gallery-item { border-radius: 12px; }
-      .gallery-overlay { padding: 14px 14px; }
-      .gallery-overlay p { font-size: 12px; }
 
       .features { padding: 0 20px 56px; }
       .specs { padding-left: 20px; padding-right: 20px; }
@@ -371,32 +352,28 @@
   <div class="gallery fade-in" id="gallery" role="region" aria-label="App screenshots" tabindex="0">
     <div class="gallery-track">
       <div class="gallery-item">
-        <picture><source srcset="assets/iphone/1.webp" type="image/webp"><img src="assets/iphone/1.png" alt="" loading="eager"></picture>
-        <div class="gallery-overlay"><p data-i18n="preview.1">SView<br>Create panoramic carousels and collages for social media</p></div>
+        <picture data-gallery-slide="1"><source srcset="assets/iphone/r136/en-US/1.webp" type="image/webp"><img src="assets/iphone/r136/en-US/1.jpg" width="443" height="960" alt="Design carousels and collages that make your posts stand out" loading="eager"></picture>
       </div>
       <div class="gallery-item">
-        <picture><source srcset="assets/iphone/2.webp" type="image/webp"><img src="assets/iphone/2.png" alt="" loading="eager"></picture>
-        <div class="gallery-overlay"><p data-i18n="preview.2">Seamless carousels<br>Creative collages<br>A free canvas</p></div>
+        <picture data-gallery-slide="2"><source srcset="assets/iphone/r136/en-US/2.webp" type="image/webp"><img src="assets/iphone/r136/en-US/2.jpg" width="443" height="960" alt="One seamless carousel Room for detail and creativity" loading="eager"></picture>
       </div>
       <div class="gallery-item">
-        <picture><source srcset="assets/iphone/3.webp" type="image/webp"><img src="assets/iphone/3.png" alt="" loading="lazy"></picture>
-        <div class="gallery-overlay"><p data-i18n="preview.3">Multiple aspect ratios,<br>Ready for every platform</p></div>
+        <picture data-gallery-slide="3"><source srcset="assets/iphone/r136/en-US/3.webp" type="image/webp"><img src="assets/iphone/r136/en-US/3.jpg" width="443" height="960" alt="Choose the right aspect ratio for each platform" loading="lazy"></picture>
       </div>
       <div class="gallery-item">
-        <picture><source srcset="assets/iphone/4.webp" type="image/webp"><img src="assets/iphone/4.png" alt="" loading="lazy"></picture>
-        <div class="gallery-overlay"><p data-i18n="preview.4">Smart assistance,<br>Easy layout</p></div>
+        <picture data-gallery-slide="4"><source srcset="assets/iphone/r136/en-US/4.webp" type="image/webp"><img src="assets/iphone/r136/en-US/4.jpg" width="443" height="960" alt="Fine-tune sizes and positions right on your phone" loading="lazy"></picture>
       </div>
       <div class="gallery-item">
-        <picture><source srcset="assets/iphone/6.webp" type="image/webp"><img src="assets/iphone/6.png" alt="" loading="lazy"></picture>
-        <div class="gallery-overlay"><p data-i18n="preview.6">Simple tools,<br>Nothing extra</p></div>
+        <picture data-gallery-slide="5"><source srcset="assets/iphone/r136/en-US/5.webp" type="image/webp"><img src="assets/iphone/r136/en-US/5.jpg" width="443" height="960" alt="Export in high resolution as images, videos, or GIFs" loading="lazy"></picture>
       </div>
       <div class="gallery-item">
-        <picture><source srcset="assets/iphone/7.webp" type="image/webp"><img src="assets/iphone/7.png" alt="" loading="lazy"></picture>
-        <div class="gallery-overlay"><p data-i18n="preview.7">Show your work,<br>Tell your story</p></div>
+        <picture data-gallery-slide="6"><source srcset="assets/iphone/r136/en-US/6.webp" type="image/webp"><img src="assets/iphone/r136/en-US/6.jpg" width="443" height="960" alt="High-res scans of real frames Fine-tune type and images" loading="lazy"></picture>
+      </div>
+      <div class="gallery-item">
+        <picture data-gallery-slide="7"><source srcset="assets/iphone/r136/en-US/7.webp" type="image/webp"><img src="assets/iphone/r136/en-US/7.jpg" width="443" height="960" alt="A moment in each frame A story in the sequence" loading="lazy"></picture>
       </div>
     </div>
   </div>
-  <p class="gallery-note" data-i18n="gallery.note">Screenshots are from an earlier version; the interface may differ.</p>
   <div class="gallery-scrollbar-wrap"><div class="gallery-scrollbar-thumb" id="gallery-thumb"></div></div>
 </section>
 
@@ -479,6 +456,13 @@
 (function() {
   const T = {
     en: {
+      'gallery.7': "A moment in each frame A story in the sequence",
+      'gallery.6': "High-res scans of real frames Fine-tune type and images",
+      'gallery.5': "Export in high resolution as images, videos, or GIFs",
+      'gallery.4': "Fine-tune sizes and positions right on your phone",
+      'gallery.3': "Choose the right aspect ratio for each platform",
+      'gallery.2': "One seamless carousel Room for detail and creativity",
+      'gallery.1': "Design carousels and collages that make your posts stand out",
       'nav.features': 'Features',
       'nav.menu': 'Menu',
       'nav.tips': 'Tips',
@@ -501,13 +485,6 @@
       "features.privacy.desc": "Media editing and export happen on your device. SView does not upload your media or projects to its servers. Sharing is your choice; usage analytics are optional.",
       'footer.privacy': 'Privacy Policy',
       'footer.terms': 'Terms of Use',
-      'preview.1': 'SView\nCreate panoramic carousels and collages for social media',
-      'preview.2': 'Seamless carousels\nCreative collages\nA free canvas',
-      'preview.3': 'Multiple aspect ratios,\nReady for every platform',
-      'preview.4': 'Smart assistance,\nEasy layout',
-      'preview.5': 'High-resolution export,\nFast sharing',
-      'preview.6': 'Simple tools,\nNothing extra',
-      'preview.7': 'Show your work,\nTell your story',
       "features.video.title": "Share work that moves",
       "features.video.desc": "Import videos, GIFs, APNGs and animated WebP directly onto the canvas. Arrange and edit them, then export MP4 videos for easy sharing.",
       "features.modes.title": "Three ways to show your work",
@@ -526,11 +503,17 @@
       "faq.limits.a": "There is no product duration cap on the source video. Choose a segment of up to 5 minutes anywhere in it; a dynamic Carousel page is also limited to 5 minutes. Scroll runs for 3.9–30 seconds; Slide uses 1–10 seconds per page. Readability, storage and device resource limits still apply.",
       "faq.raw.q": "Can I import RAW or Live Photos?",
       "faq.raw.a": "RAW compatibility depends on Apple’s decoder, the camera format and the representation supplied by Photos; support for every RAW file is not guaranteed. Live Photos use their still image. HEICS animation is not supported. GIF, APNG and WebP imports are checked for file size, frame count and decoding limits.",
-      "gallery.note": "Screenshots are from an earlier version; the interface may differ.",
       "hero.instagram": "Follow on Instagram",
       "nav.theme": "Toggle dark mode",
     },
     zh: {
+      'gallery.7': "一帧一个瞬间 一组一段故事",
+      'gallery.6': "真实的高清扫描相框素材 精细样式编辑",
+      'gallery.5': "多种高清导出分享 图片、视频和 GIF都可以",
+      'gallery.4': "高效辅助工具 用手机也能轻松排版",
+      'gallery.3': "多种画幅比例 适配各种平台分享",
+      'gallery.2': "跨屏无缝轮播 让你的作品呈现细节与创意",
+      'gallery.1': "排版，轮播，拼图 制作高品质视觉社交媒体帖子",
       'nav.features': '功能',
       'nav.tips': '使用技巧',
       'nav.menu': '菜单',
@@ -553,13 +536,6 @@
       "features.privacy.desc": "媒体编辑与导出在设备内完成，SView 不将媒体或项目上传到自己的服务器。分享由你主动选择，使用统计可自由开关。",
       'footer.privacy': '隐私政策',
       'footer.terms': '使用条款',
-      'preview.1': 'SView\n为社交媒体创建全景轮播和拼贴',
-      'preview.2': '无缝轮播\n创意拼贴\n自由画布',
-      'preview.3': '多种宽高比，\n适配每个平台',
-      'preview.4': '智能辅助，\n轻松排版',
-      'preview.5': '高分辨率导出，\n快速分享',
-      'preview.6': '简洁工具，\n恰到好处',
-      'preview.7': '展示你的作品，\n讲述你的故事',
       "features.video.title": "分享动态作品",
       "features.video.desc": "支持视频和 GIF／APNG／动态 WebP 导入画布，直接排版编辑，输出为 MP4 视频，轻松分享。",
       "features.modes.title": "三种方式，展示作品",
@@ -578,11 +554,17 @@
       "faq.limits.a": "原视频不设产品时长上限，可在全片任意位置选取最长 5 分钟的片段；动态轮播单页同样最长 5 分钟。画廊时长为 3.9–30 秒，幻灯片每页间隔为 1–10 秒。仍受文件可读取性、存储空间及设备资源限制。",
       "faq.raw.q": "支持 RAW 和 Live Photo 吗？",
       "faq.raw.a": "RAW 兼容性取决于 Apple 解码能力、相机格式及相册交付的表示，不保证支持所有 RAW 文件。Live Photo 使用静照片，不支持 HEICS 动画。GIF、APNG、WebP 导入有文件大小、帧数与解码资源限制。",
-      "gallery.note": "截图来自较早版本，实际界面可能有所不同。",
       "hero.instagram": "关注 Instagram",
       "nav.theme": "切换深色模式",
     },
     'zh-Hant': {
+      'gallery.7': "一幀一個瞬間 一組一段故事",
+      'gallery.6': "高解析掃描的實體相框 細調文字與圖片樣式",
+      'gallery.5': "高畫質匯出 圖片、影片、GIF 都可以",
+      'gallery.4': "在手機上就能輕鬆排版 微調每個元素的大小和位置",
+      'gallery.3': "依照分享平台 挑選合適的畫面比例",
+      'gallery.2': "跨頁無縫輪播 讓作品展現細節與創意",
+      'gallery.1': "輪播、拼貼、排版 做出有質感的社群貼文",
       'nav.menu': '選單',
       'nav.features': '功能',
       'nav.tips': '使用技巧',
@@ -605,13 +587,6 @@
       "features.privacy.desc": "媒體編輯與匯出在裝置內完成，SView 不將媒體或專案上傳至自己的伺服器。分享由你主動選擇，使用統計可自由開關。",
       'footer.privacy': '隱私權政策',
       'footer.terms': '使用條款',
-      'preview.1': 'SView\n為社群媒體建立全景輪播和拼貼',
-      'preview.2': '無縫輪播\n創意拼貼\n自由畫布',
-      'preview.3': '多種寬高比，\n適配每個平台',
-      'preview.4': '智慧輔助，\n輕鬆排版',
-      'preview.5': '高解析度匯出，\n快速分享',
-      'preview.6': '簡潔工具，\n恰到好處',
-      'preview.7': '展示你的作品，\n講述你的故事',
       "features.video.title": "分享動態作品",
       "features.video.desc": "支援影片及 GIF／APNG／動態 WebP 匯入畫布，直接編排與編輯，輸出為 MP4 影片，輕鬆分享。",
       "features.modes.title": "三種方式，展示作品",
@@ -630,11 +605,17 @@
       "faq.limits.a": "原影片不設產品時間上限，可在全片任意位置選取最長 5 分鐘的片段；動態輪播單頁同樣最長 5 分鐘。畫廊為 3.9–30 秒，幻燈片每頁間隔為 1–10 秒。仍受檔案可讀性、儲存空間及裝置資源限制。",
       "faq.raw.q": "支援 RAW 和 Live Photo 嗎？",
       "faq.raw.a": "RAW 相容性取決於 Apple 解碼能力、相機格式及相簿交付的表示，不保證支援所有 RAW 檔案。Live Photo 使用靜照片，不支援 HEICS 動畫。GIF、APNG、WebP 匯入有檔案大小、幀數與解碼資源限制。",
-      "gallery.note": "截圖來自較早版本，實際介面可能有所不同。",
       "hero.instagram": "追蹤 Instagram",
       "nav.theme": "切換深色模式",
     },
     ja: {
+      'gallery.7': "一枚に、一瞬を。 その連なりに、物語を。",
+      'gallery.6': "実物スキャンの高精細フレーム 文字や画像のスタイルを微調整",
+      'gallery.5': "画像も動画もGIFも 高画質で書き出し",
+      'gallery.4': "スマホで手軽にレイアウト 位置もサイズも思いどおり",
+      'gallery.3': "投稿先に合わせて ぴったりの縦横比を選べる",
+      'gallery.2': "ひと続きのカルーセル 細部もアイデアも伝わる",
+      'gallery.1': "カルーセルもコラージュも こだわりのSNS投稿に",
       'nav.features': '機能',
       'nav.menu': 'メニュー',
       'nav.tips': '使い方のヒント',
@@ -657,13 +638,6 @@
       "features.privacy.desc": "メディアの編集と書き出しは端末内で処理し、SView のサーバーにアップロードしません。共有はユーザーが選択し、利用統計は任意です。",
       'footer.privacy': 'プライバシーポリシー',
       'footer.terms': '利用規約',
-      'preview.1': 'SView\nSNS向けパノラマカルーセルとコラージュを作成',
-      'preview.2': 'シームレスなカルーセル\nクリエイティブなコラージュ\n自由なキャンバス',
-      'preview.3': '多彩なアスペクト比、\nあらゆるプラットフォームに対応',
-      'preview.4': 'スマートアシスタンス、\n簡単レイアウト',
-      'preview.5': '高解像度エクスポート、\n素早くシェア',
-      'preview.6': 'シンプルなツール、\n余計なものなし',
-      'preview.7': '作品を見せよう、\n物語を伝えよう',
       "features.video.title": "動きのある作品をシェア",
       "features.video.desc": "動画、GIF、APNG、アニメーション WebP をキャンバスに直接読み込み。配置・編集して MP4 動画に書き出し、手軽にシェアできます。",
       "features.modes.title": "作品を見せる3つの方法",
@@ -682,11 +656,17 @@
       "faq.limits.a": "元動画に製品上の時間制限はありません。任意の位置から最長5分の区間を選べます。動的 Carousel ページも最長5分。Scroll は3.9〜30秒、Slide は1ページ1〜10秒です。読み込み可否、保存容量、端末リソースの制限があります。",
       "faq.raw.q": "RAW や Live Photo は？",
       "faq.raw.a": "RAW は Apple のデコーダー、カメラ形式、写真ライブラリが提供するデータに依存し、全ファイル対応は保証しません。Live Photo は静止画のみ。HEICS アニメーションは非対応です。GIF・APNG・WebP には容量・フレーム数・デコードの制限があります。",
-      "gallery.note": "画像は旧バージョンのものです。実際の画面とは異なる場合があります。",
       "hero.instagram": "Instagramをフォロー",
       "nav.theme": "ダークモードを切り替え",
     },
     ko: {
+      'gallery.7': "한 장에 담긴 순간 여러 장이 들려주는 이야기",
+      'gallery.6': "실제 프레임을 고해상도로 스캔 글꼴과 이미지 스타일을 미세 조정",
+      'gallery.5': "이미지·동영상·GIF로 고화질 내보내기",
+      'gallery.4': "폰에서도 간편하게 크기와 위치를 조절하세요",
+      'gallery.3': "다양한 화면 비율 플랫폼에 맞춰 공유",
+      'gallery.2': "끊김 없이 이어지는 캐러셀 디테일과 아이디어를 담을 공간",
+      'gallery.1': "캐러셀부터 콜라주까지 내 손으로 만드는 감각적인 피드",
       'nav.features': '기능',
       'nav.menu': '메뉴',
       'nav.tips': '사용 팁',
@@ -709,13 +689,6 @@
       "features.privacy.desc": "미디어 편집과 내보내기는 기기에서 처리되며 SView 서버에 업로드하지 않습니다. 공유는 직접 선택하며 사용 통계는 선택 사항입니다.",
       'footer.privacy': '개인정보 처리방침',
       'footer.terms': '이용약관',
-      'preview.1': 'SView\nSNS용 파노라마 캐러셀과 콜라주 제작',
-      'preview.2': '매끄러운 캐러셀\n크리에이티브 콜라주\n자유로운 캔버스',
-      'preview.3': '다양한 화면 비율,\n모든 플랫폼에 대응',
-      'preview.4': '스마트 보조,\n쉬운 레이아웃',
-      'preview.5': '고해상도 내보내기,\n빠른 공유',
-      'preview.6': '심플한 도구,\n군더더기 없이',
-      'preview.7': '작품을 보여주세요,\n이야기를 들려주세요',
       "features.video.title": "움직이는 작품을 공유하세요",
       "features.video.desc": "동영상, GIF, APNG, 움직이는 WebP를 캔버스로 바로 가져와 배치하고 편집하세요. MP4 동영상으로 내보내 손쉽게 공유할 수 있어요.",
       "features.modes.title": "작품을 보여 주는 세 가지 방법",
@@ -734,11 +707,17 @@
       "faq.limits.a": "원본 영상에는 제품상 길이 제한이 없습니다. 원하는 위치에서 최대 5분 구간을 선택할 수 있으며 동적 Carousel 페이지도 최대 5분입니다. Scroll는 3.9–30초, Slide는 페이지당 1–10초입니다. 파일 읽기, 저장 공간, 기기 리소스 제한은 적용됩니다.",
       "faq.raw.q": "RAW와 Live Photo도 지원하나요?",
       "faq.raw.a": "RAW 호환성은 Apple 디코더, 카메라 형식, 사진 앱이 제공하는 데이터에 따라 달라지며 모든 RAW 파일을 보장하지 않습니다. Live Photo는 정지 이미지만 사용합니다. HEICS 애니메이션은 지원하지 않습니다. GIF·APNG·WebP에는 용량·프레임 수·디코딩 제한이 있습니다.",
-      "gallery.note": "이전 버전의 스크린샷입니다. 실제 화면과 다를 수 있습니다.",
       "hero.instagram": "Instagram 팔로우",
       "nav.theme": "다크 모드 전환",
     },
     es: {
+      'gallery.7': "Un instante en cada imagen Una historia en la secuencia",
+      'gallery.6': "Marcos escaneados en HD Ajustes de texto e imagen",
+      'gallery.5': "Exporta en alta calidad como imagen, vídeo o GIF",
+      'gallery.4': "Ajusta tamaños y posiciones desde tu móvil",
+      'gallery.3': "Elige la proporción ideal para cada plataforma",
+      'gallery.2': "Un carrusel sin cortes Espacio para detalles e ideas",
+      'gallery.1': "Dale estilo a tus publicaciones con carruseles y collages",
       'nav.features': 'Funciones',
       'nav.menu': 'Menú',
       'nav.tips': 'Consejos',
@@ -761,13 +740,6 @@
       "features.privacy.desc": "La edición y exportación se procesan en tu dispositivo. SView no sube tus medios ni proyectos a sus servidores. Tú eliges si compartes; las estadísticas de uso son opcionales.",
       'footer.privacy': 'Política de privacidad',
       'footer.terms': 'Condiciones de uso',
-      'preview.1': 'SView\nCrea carruseles panorámicos y collages para redes sociales',
-      'preview.2': 'Carruseles perfectos\nCollages creativos\nUn lienzo libre',
-      'preview.3': 'Múltiples proporciones,\nListo para cada plataforma',
-      'preview.4': 'Asistencia inteligente,\nDiseño fácil',
-      'preview.5': 'Exportación en alta resolución,\nCompartir rápido',
-      'preview.6': 'Herramientas simples,\nNada de más',
-      'preview.7': 'Muestra tu trabajo,\nCuenta tu historia',
       "features.video.title": "Comparte obras en movimiento",
       "features.video.desc": "Importa vídeos, GIF, APNG y WebP animado directamente al lienzo. Organízalos y edítalos, y expórtalos como vídeos MP4 para compartirlos fácilmente.",
       "features.modes.title": "Tres formas de mostrar tus obras",
@@ -786,7 +758,6 @@
       "faq.limits.a": "No hay límite de duración del vídeo original impuesto por el producto. Puedes elegir hasta 5 minutos desde cualquier punto; cada página dinámica de Carousel también admite hasta 5 minutos. Scroll dura 3,9–30 segundos; Slide usa 1–10 segundos por página. Se aplican límites de lectura, espacio y recursos del dispositivo.",
       "faq.raw.q": "¿Puedo importar RAW o Live Photos?",
       "faq.raw.a": "La compatibilidad RAW depende del decodificador de Apple, del formato de cámara y de la representación entregada por Fotos; no se garantiza todo archivo RAW. Live Photos usa la imagen fija. No se admite animación HEICS. GIF, APNG y WebP tienen límites de tamaño, fotogramas y decodificación.",
-      "gallery.note": "Capturas de una versión anterior; la interfaz puede variar.",
       "hero.instagram": "Síguenos en Instagram",
       "nav.theme": "Cambiar modo oscuro",
     }
@@ -796,9 +767,19 @@
   const cjkLangs = new Set(['zh', 'zh-Hant', 'ja', 'ko']);
   let currentLang = 'en';
 
+  const screenshotLocales = {"en": "en-US", "zh": "zh-Hans", "zh-Hant": "zh-Hant", "ja": "ja", "ko": "ko", "es": "es-ES"};
+
   function setLanguage(lang) {
     if (!T[lang]) return;
     currentLang = lang;
+    document.querySelectorAll('[data-gallery-slide]').forEach(function(picture) {
+      const slide = picture.dataset.gallerySlide;
+      const asset = 'assets/iphone/r136/' + screenshotLocales[lang] + '/' + slide;
+      picture.querySelector('source').srcset = asset + '.webp';
+      const image = picture.querySelector('img');
+      image.src = asset + '.jpg';
+      image.alt = T[lang]['gallery.' + slide];
+    });
     document.querySelectorAll("[data-i18n-aria]").forEach(function(el) { el.setAttribute("aria-label", T[lang][el.dataset.i18nAria]); });
     document.querySelector('meta[name="description"]').content = T[lang]["hero.subtitle"];
     document.querySelector('meta[property="og:description"]').content = T[lang]["hero.subtitle"];
