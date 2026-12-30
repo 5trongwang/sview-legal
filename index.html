@@ -38,6 +38,8 @@
     .nav-sections a { display: inline-flex; align-items: center; min-height: 40px; white-space: nowrap; }
     .nav-disclosure > summary { display: none; }
     #features { scroll-margin-top: 72px; }
+    /* Keep the linked demo closest to the viewport center for autoplay. */
+    #frame { scroll-margin-top: max(72px, 50vh - 195px); }
 
     /* ===== HERO ===== */
     .hero { text-align: center; padding: 56px 24px 0; }
@@ -272,6 +274,7 @@
       .home-nav .lang-option { min-height: 44px; }
     }
     @media (max-width: 640px) {
+      #frame { scroll-margin-top: max(72px, 50vh - 300px); }
       .hero { padding: 40px 20px 0; }
       .hero-icon { width: 72px; height: 72px; margin-bottom: 14px; }
       .hero-app-title { font-size: 12px; margin-bottom: 20px; }
@@ -407,6 +410,20 @@
     <div class="feature-media"><video class="feature-video" muted loop playsinline preload="none" width="720" height="960" poster="https://cdn.sviewapp.com/site/features/collage-2f91ef24ace8.jpg" data-i18n-aria="features.collage.title" aria-label=""><source src="https://cdn.sviewapp.com/site/features/collage-2ac066d4dffe.mp4" type="video/mp4"></video></div>
   </div>
 
+  <div class="feature-item has-media fade-in" id="frame">
+    <div class="feature-text">
+      <div class="feature-title" data-i18n="features.frame.title">Scanned Photo Frames</div>
+      <div class="feature-desc" data-i18n="features.frame.desc">Try the same photo in a film frame, an instant print or a paper mat. Mix 35 mm and medium format on one canvas, or switch styles to see how the edges change the picture.</div>
+    </div>
+    <div class="feature-media">
+      <video class="feature-video" muted loop playsinline preload="none" width="720" height="960"
+             poster="https://cdn.sviewapp.com/site/features/frame-f5df8ad525ce.jpg"
+             data-i18n-aria="features.frame.title" aria-label="Scanned Photo Frames">
+        <source src="https://cdn.sviewapp.com/site/features/frame-66e8f62fb328.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
   <div class="feature-item has-media fade-in">
     <div class="feature-text">
       <div class="feature-title" data-i18n="features.text.title">Text &amp; Fonts</div>
@@ -481,6 +498,8 @@
       'features.carousel.desc': 'Import wide photos and panoramas. SView splits them into perfectly aligned carousel slides.',
       'features.collage.title': 'Creative Collage Canvas',
       "features.collage.desc": "Arrange photos and videos freely on the canvas with quick, precise alignment tools and full control over layout, position and framing.",
+      'features.frame.title': 'Scanned Photo Frames',
+      'features.frame.desc': 'Try the same photo in a film frame, an instant print or a paper mat. Mix 35 mm and medium format on one canvas, or switch styles to see how the edges change the picture.',
       'features.text.title': 'Text & Fonts',
       'features.text.desc': 'Add text with a curated font library, upload your own fonts (Pro), and create unique styles with Style effects.',
       'features.ratio.title': 'Every Platform, Every Ratio',
@@ -532,6 +551,8 @@
       'features.carousel.desc': '导入宽幅照片和全景图，SView 将其分割为完美对齐的轮播卡片。',
       'features.collage.title': '创意拼贴画布',
       "features.collage.desc": "利用便捷精确的对齐功能，在画布上自由排版照片和视频，轻松掌控布局、位置与构图。",
+      'features.frame.title': '高清扫描相框',
+      'features.frame.desc': '给同一张照片换上胶片、拍立得、卡纸或艺术边框，看看齿孔、纸纹和留白如何改变画面。也可以把 35mm 和中画幅底片排在同一张画布上，做成一组作品。',
       'features.text.title': '文字与字体',
       'features.text.desc': '添加文字，从精选字库挑选或上传自己的字体（Pro），用 Style 效果创造独特风格。',
       'features.ratio.title': '全平台，全比例',
@@ -583,6 +604,8 @@
       'features.carousel.desc': '匯入寬幅照片和全景圖，SView 將其分割為完美對齊的輪播卡片。',
       'features.collage.title': '創意拼貼畫布',
       "features.collage.desc": "利用便捷精準的對齊功能，在畫布上自由編排照片與影片，輕鬆掌握版面、位置與構圖。",
+      'features.frame.title': '高解析掃描相框',
+      'features.frame.desc': '為同一張照片換上底片、拍立得、卡紙或藝術邊框，看看齒孔、紙紋與留白如何改變畫面。也可以把 35mm 和中片幅底片排在同一張畫布上，編成一組作品。',
       'features.text.title': '文字與字體',
       'features.text.desc': '新增文字，從精選字庫挑選或上傳自己的字體（Pro），用 Style 效果創造獨特風格。',
       'features.ratio.title': '全平台，全比例',
@@ -634,6 +657,8 @@
       'features.carousel.desc': 'ワイド写真やパノラマを取り込み、完璧に並んだカルーセルスライドに分割。',
       'features.collage.title': 'クリエイティブなコラージュキャンバス',
       "features.collage.desc": "手軽で精密な整列機能を使い、写真や動画をキャンバスに自由に配置。レイアウト、位置、フレーミングを思いどおりに調整できます。",
+      'features.frame.title': '実物をスキャンしたフレーム',
+      'features.frame.desc': '同じ写真をフィルムやインスタント写真、マット、アートフレームに入れて、縁の質感や余白の違いを見比べてみましょう。35mmと中判のフィルムをひとつのキャンバスに並べて組写真にもできます。',
       'features.text.title': 'テキストとフォント',
       'features.text.desc': 'テキストを追加。厳選フォントライブラリから選ぶか自分のフォントをアップロード（Pro）、Style エフェクトで独自のスタイルを。',
       'features.ratio.title': 'すべてのプラットフォーム、すべての比率',
@@ -685,6 +710,8 @@
       'features.carousel.desc': '와이드 사진과 파노라마를 가져와 완벽하게 정렬된 캐러셀 슬라이드로 분할합니다.',
       'features.collage.title': '크리에이티브 콜라주 캔버스',
       "features.collage.desc": "간편하고 정밀한 정렬 기능으로 캔버스에 사진과 동영상을 자유롭게 배치하고 레이아웃, 위치, 구도를 원하는 대로 조정하세요.",
+      'features.frame.title': '고해상도로 스캔한 프레임',
+      'features.frame.desc': '같은 사진에 필름, 즉석사진, 매트지, 아트 프레임을 번갈아 적용해 보세요. 테두리의 질감과 여백에 따라 분위기가 달라져요. 한 캔버스에 35mm와 중형 필름을 함께 배치해 연작을 만들 수도 있어요.',
       'features.text.title': '텍스트와 폰트',
       'features.text.desc': '텍스트를 추가하세요. 엄선된 폰트 라이브러리에서 고르거나 직접 폰트를 업로드(Pro)하고, Style 효과로 나만의 스타일을 만드세요.',
       'features.ratio.title': '모든 플랫폼, 모든 비율',
@@ -736,6 +763,8 @@
       'features.carousel.desc': 'Importa fotos panorámicas y SView las divide en slides perfectamente alineados.',
       'features.collage.title': 'Lienzo creativo para collages',
       "features.collage.desc": "Organiza fotos y vídeos libremente con herramientas de alineación rápidas y precisas, y controla la composición, la posición y el encuadre.",
+      'features.frame.title': 'Marcos escaneados en alta resolución',
+      'features.frame.desc': 'Prueba marcos de película, de foto instantánea o de paspartú para ver cómo cambia una misma foto. También puedes combinar negativos de 35 mm y de formato medio en un solo lienzo.',
       'features.text.title': 'Texto y fuentes',
       'features.text.desc': 'Añade texto con una biblioteca de fuentes seleccionada, sube tus propias fuentes (Pro) y crea estilos únicos con efectos de Style.',
       'features.ratio.title': 'Todas las plataformas, todas las proporciones',
@@ -1016,7 +1045,12 @@
     var videoObserver = new IntersectionObserver(function(entries) {
       entries.forEach(function(entry) {
         if (entry.isIntersecting) visibleVideos.add(entry.target);
-        else { visibleVideos.delete(entry.target); if (!entry.target.paused) entry.target.pause(); }
+        else {
+          visibleVideos.delete(entry.target);
+          // The video can re-enter before the next scheduled pick.
+          if (entry.target === activeVideo) activeVideo = null;
+          if (!entry.target.paused) entry.target.pause();
+        }
       });
       queuePick();
     }, { threshold: [0, 0.5, 1] });
